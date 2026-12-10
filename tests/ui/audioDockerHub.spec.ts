@@ -2,7 +2,7 @@ import { tags } from "../../config/tags";
 import { Page } from "@playwright/test";
 import { test, expect } from "../../fixtures/uiPageFixtures";
 import { testStepWithScreenshot } from "../../utils/stepHelper";
-import users from "../../test-data/loginUsers.json";
+import users from "../../test-data/loginUsers";
 import textLists from "../../test-data/textLists.json";
 import checkouts from "../../test-data/checkoutData.json";
 let orderNo = "";

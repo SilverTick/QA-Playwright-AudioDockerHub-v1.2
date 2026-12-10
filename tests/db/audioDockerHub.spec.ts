@@ -1,6 +1,6 @@
 import { tags } from "../../config/tags";
 import { test, expect } from "@playwright/test";
-import users from "../../test-data/loginUsers.json";
+import users from "../../test-data/loginUsers";
 import {
   getUsersCollection,
   closeMongoClient,
