@@ -1,0 +1,8 @@
+{
+  message: 'Username update successed!',
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuZXd1c2VybmFtZSI6InNpbXNpbV9hcGl6IiwiaWF0IjoxNzk2OTA0MzE0fQ.0JZWw-iXKtiXHb2KXGxgUupb0gGMM3jAnHV6kqTtsow'
+}
+{
+  "message": "Username update successed!",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuZXd1c2VybmFtZSI6InNpbXNpbV9hcGl6IiwiaWF0IjoxNzk2OTA0MzE0fQ.0JZWw-iXKtiXHb2KXGxgUupb0gGMM3jAnHV6kqTtsow"
+}
