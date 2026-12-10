@@ -20,8 +20,9 @@ concurrency:
 jobs:
   test:
     name: Docker Deployment and Playwright Tests
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
 
     env:
       ENV: uat
